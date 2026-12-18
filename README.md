@@ -209,7 +209,6 @@ document-compliance-platform/
 - Vercel deployment
 - Hostinger VPS configuration
 
-## Developer Information
 
 ## Project Team
 
