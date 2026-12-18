@@ -217,7 +217,7 @@ document-compliance-platform/
 |---|---|
 | Sameen Saqib | 24014119-098 |
 | Yahya | 24014119-055 |
-| Tanish | 24014119-169 |
+| Danish | 24014119-169 |
 
 ## Academic Information
 
